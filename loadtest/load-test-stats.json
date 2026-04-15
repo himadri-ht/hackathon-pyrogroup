@@ -1,0 +1,21 @@
+{
+  "test_config": {
+    "target_tps": 100,
+    "duration_seconds": 60,
+    "total_requests": 4664
+  },
+  "results": {
+    "successful_requests": 4664,
+    "failed_requests": 0,
+    "success_rate_percent": 100.00,
+    "actual_tps": 77.73
+  },
+  "latency_ms": {
+    "min": 82,
+    "avg": 83,
+    "p50": 84,
+    "p95": 86,
+    "p99": 88,
+    "max": 150
+  }
+}

@@ -1,0 +1,36 @@
+# Build artifacts
+target/
+*.jar
+*.war
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Logs
+logs/
+*.log
+
+# Test data
+loadtest/test-data.csv
+loadtest/*.jtl
+loadtest/jmeter.log
+
+# PCAP files
+*.pcap
+*.pcapng
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Maven
+dependency-reduced-pom.xml
+
+# Temporary files
+*.zip
+pcap-captures/

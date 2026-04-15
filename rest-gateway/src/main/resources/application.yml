@@ -1,0 +1,38 @@
+server:
+  port: 8080
+  tomcat:
+    threads:
+      max: 200
+      min-spare: 10
+
+spring:
+  application:
+    name: telecom-bridge-gateway
+  
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+  metrics:
+    export:
+      prometheus:
+        enabled: true
+
+diameter:
+  server:
+    host: localhost
+    port: 3868
+  connection:
+    timeout: 5000
+  watchdog:
+    interval: 30000
+  request:
+    timeout: 10000
+
+logging:
+  level:
+    root: INFO
+    com.telecom: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
