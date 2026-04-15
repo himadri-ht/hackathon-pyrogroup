@@ -20,10 +20,6 @@ loadtest/test-data.csv
 loadtest/*.jtl
 loadtest/jmeter.log
 
-# PCAP files
-*.pcap
-*.pcapng
-
 # OS files
 .DS_Store
 Thumbs.db
